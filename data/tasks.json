@@ -1,0 +1,27 @@
+[
+    {
+        "id": "263d2443-7a62-4636-b89c-fb111c04f426",
+        "title": "Learn MCP Protocol",
+        "completed": true
+    },
+    {
+        "id": "4a7dfcb0-dacb-4e3e-a200-7879b5d95593",
+        "title": "Understand MCP Client",
+        "completed": true
+    },
+    {
+        "id": "28d01c8e-9121-44bf-af2a-796b027344eb",
+        "title": "Understand MCP Client",
+        "completed": true
+    },
+    {
+        "id": "d86d0c57-6a51-4937-9fc7-116fb9824ce4",
+        "title": "Learn MCP Architecture",
+        "completed": false
+    },
+    {
+        "id": "4ffc6304-4cde-4750-832e-7b2c2779fa89",
+        "title": "Learn MCP architecture",
+        "completed": false
+    }
+]
